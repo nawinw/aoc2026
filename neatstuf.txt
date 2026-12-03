@@ -1,0 +1,3 @@
+#embed
+std::views::split
+std::println

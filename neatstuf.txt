@@ -3,3 +3,4 @@ std::views::split
 std::println
 std::mdspan
 std::submdspan
+std::erase

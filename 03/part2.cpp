@@ -52,7 +52,6 @@ int main(int argc, char* argv[])
   int rows = std::ranges::count(data, data + sizeof(data), '\n') + 1;
   int cols = std::string_view(data).find("\n") + 1;
 
-  std::layout_stride::mapping<std::dextents<std::size_t, 2>> mapping;
   auto map = std::mdspan(data, rows, cols);
   auto submap = std::submdspan(map, std::full_extent, std::pair{0, cols - 1});
 

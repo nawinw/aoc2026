@@ -4,3 +4,4 @@ std::println
 std::mdspan
 std::submdspan
 std::erase
+std::copyable_function
